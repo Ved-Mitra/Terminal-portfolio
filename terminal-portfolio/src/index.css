@@ -1,0 +1,35 @@
+/* Tailwind directives removed; ensure this file is processed by Tailwind CLI or your build tool */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body {
+  @apply bg-black text-green-400 font-mono;
+  background: radial-gradient(circle at center, #001a00, #000000);
+  background-attachment: fixed;
+}
+
+.glow-text {
+  text-shadow: 0 0 8px #00ff99, 0 0 16px #00ff99;
+}
+
+.fade-in {
+  animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.98); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* ✨ Blinking white block cursor */
+.cursor-block::after {
+  content: '█';
+  display: inline-block;
+  margin-left: 2px;
+  color: white;
+  animation: blink 1s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
